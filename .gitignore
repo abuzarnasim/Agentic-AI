@@ -1,0 +1,28 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.log
+out/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Node 
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
